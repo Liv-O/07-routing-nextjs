@@ -4,7 +4,7 @@ import {
   HydrationBoundary,
   QueryClient,
 } from '@tanstack/react-query';
-import NotesByCategoryClient from './NotesByCategory.client';
+import NotesByCategoryClient from './Notes.client';
 
 type Props = {
   params: Promise<{ slug: string[] }>;

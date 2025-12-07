@@ -5,7 +5,7 @@ import {
   HydrationBoundary,
   QueryClient,
 } from '@tanstack/react-query';
-import NoteDetailsClientPreview from '@/app/@modal/(.)notes/[id]/NoteDetailsPreview.client';
+import NoteDetailsClientPreview from '@/app/@modal/(.)notes/[id]/NotePreview.client';
 
 type Props = {
   params: Promise<{ id: string }>;
