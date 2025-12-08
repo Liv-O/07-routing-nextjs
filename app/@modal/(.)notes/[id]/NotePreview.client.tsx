@@ -36,6 +36,12 @@ const NoteDetailsClientPreview = () => {
           <p className={css.content}>{note.content}</p>
           <p className={css.date}>{formattedDate}</p>
         </div>
+        <button
+          onClick={closeModal}
+          className={css.backBtn}
+          type="button">
+          Close
+        </button>
       </div>
     </Modal>
   );

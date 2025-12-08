@@ -8,7 +8,7 @@ const NotesSidebar = async () => {
   return (
     <ul className={css.menuList}>
       <li
-        key={crypto.randomUUID()}
+        key={'all'}
         className={css.menuItem}>
         <Link
           href={`/notes/filter/all`}
@@ -19,7 +19,7 @@ const NotesSidebar = async () => {
       {tags.map((tag) => {
         return (
           <li
-            key={crypto.randomUUID()}
+            key={tag}
             className={css.menuItem}>
             <Link
               href={`/notes/filter/${tag}`}
